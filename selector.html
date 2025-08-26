@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectors</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+        }
+        /* to apply these properties to all h1 */
+        h1{
+           background-color: violet; 
+        }
+        /* to apply the property to those with specific ids (remember it begins with .) */
+ .test1{
+
+    background-color: green;
+
+}
+        body{
+            background-color: lightpink;
+        }
+        /* go for a tag having target=_parent */
+a[target="_parent"]{
+    background-color: red;
+    padding: 1px;
+    
+}
+ /* to apply changes to h3 and h2 both */
+h2,h3{
+    background: burlywood;
+}
+/* to highlight li inside ul ie. element inside other element*/
+        ul li{
+            background-color:chocolate;
+        }
+        /* to perform operations in a tag inside header */
+       header>a{
+        background-color: aquamarine;
+       }
+       /* to select only first p after img */
+       img + p{
+        background-color: blue;
+       }
+    </style>
+    
+</head>
+<body>
+    <h1>This is heading 1 </h1>
+<h2 class="test1" > This is heading2</h2>
+<h3 id="bg-green" class="bg-orange"> This is heading3</h3>
+<a target="_parent" href="http://google.com" >GOOGLE</a>
+
+<h1> Again heading 1</h1>
+<h2> Now heading 2</h2>
+<h3> Now heading 3</h3>
+<ul>
+    <li>One</li>
+    <li>Two</li>
+    <li>Three</li>
+</ul>
+<li>Four</li>
+<header>
+    <a href="#" > Google</a>
+    <nav>
+        <ul>
+            <li>Home</li>
+            <a href="#">Logo</a>
+        </ul>
+    </nav>
+    <a href="#">Bing</a>
+</header>
+
+<div>
+    <img src="#" alt="">
+    <p> I am good as I am 1</p>
+    <p> I am good as I am 2</p>
+<p> I am good as I am 3</p>
+<div>
+<p> I am good as I am M</p>
+</div>
+</div>
+
+
+<a target="_parent" href="https://google.com"> GOOGLE2</a>
+
+
+</body>
+</html>

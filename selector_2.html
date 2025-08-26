@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    body{
+        background-color: aliceblue;
+    }
+    /* to change colour / perform other operations when cursor is hovered over it */
+    h1:hover{
+        background-color: yellow;
+    }
+    button:hover{
+        background-color: indigo;
+        padding: 10px;
+    }
+    /* only first child of div adapts given properties */ 
+    div:first-child{
+        background-color: green;
+    }
+
+/* to select every 2n th element */
+div:nth-child(2n){
+background-color: red;
+}
+/* to insert this thing after all h1 */
+h1::after{
+    content: "AFTER !!" ;
+    color: brown;
+    font-size: 10px;
+}
+
+h1::before{
+    content: "BEFORE !!! !!" ;
+    color: brown;
+    font-size: 20px;
+}
+p::first-letter{
+    background-color: khaki;
+font-size: 60px;
+
+}
+
+
+</style>
+</head>
+<body>
+    <h1> Lorem ipsum dolor sit amet consectetur adipisicing elit</h1>
+<input disabled type="checkbox" name="" id="">
+<button>Submit </button>
+<h1> Hover</h1>
+<button>Focus</button>
+<!-- required=true to make filling that fiels mandatory -->
+<input type="text" required="true" />
+<input type="checkbox">
+<input type="text" disabled="true" />
+<div>
+    <div> one</div>
+    <div> two</div>
+    <div> three</div>
+
+</div>
+<h1> Heading after 3 divs</h1>
+<h2> First letter selector</h2>
+<p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda quisquam sapiente aut quae voluptates porro aspernatur nostrum aliquid excepturi? Eius nemo deleniti nihil dolore cumque tenetur sint blanditiis voluptatibus assumenda?</p>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: grid;
+/* to repeat columns ; auto fill as many can fill a row; min 200px; max acc to content */
+grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+
+            /* to make 3 columns of 200 px each 
+            grid-template-columns: 200px 200px 200px;*/
+/* to show that gap b/w 2 grids */
+            grid-gap:20px;
+
+          /*  grid-auto-rows: 1000px;*/
+        /*grid-auto-columns: 300px;  --> make rows and columns of this size */
+
+      /* minsize should be 100px max should be decided acc tocontent */
+        grid-auto-rows: minmax(100px,auto);
+        grid-auto-columns: minmax(50px,auto);
+        column-gap: 30px; /* gap b/w 2 columns*/
+        row-gap: 50px;
+        }
+        .items{
+            background-color: lightcoral;
+            border: 3px green;
+            border-radius: 3px;
+        }
+#item2{
+    /* in inspect se this where 2,3 , n is written ; frmop there choose from where is particular item is to be placed*/
+    grid-row-start: 2;
+    grid-row-end: 3;
+    grid-column-start: 3;
+    grid-column-end: 4;
+}
+#item1{
+    grid-row-start: 1;
+    grid-row-end: 3;
+}
+#item2{
+     grid-column-start: 1;
+    grid-column-end: 4;
+}
+.item-2-container{
+    display: grid;
+}
+.nested-item{
+    border:3px greenyellow solid;
+    border-radius: 3px;
+    background-color: palegreen;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+       <div class="items" id="item1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum quidem in eveniet reprehenderit at officiis. Vitae perferendis, quod repellendus at nisi corrupti reprehenderit minima nemo doloremque nihil. Est, saepe ducimus?</div>
+       <div class="items item-2-container" id="item2">
+        <div class="nested-item">Dabbe-mai_dabba 1</div>
+        <div class="nested-item">Dabbe-mai_dabba 2</div>
+        <div class="nested-item">Dabbe-mai_dabba 3</div>
+       </div>
+       <div class="items">Dabba 3</div>
+       <div class="items">Dabba 4</div>
+       <div class="items">Dabba 5</div>
+    </div>
+</body>
+</html>

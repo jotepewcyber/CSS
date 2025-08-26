@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>FlexBox</title>
+<style>
+    /* display :flex enables us to use proper5ies of flex box.It arranages items from left to right */
+
+    .container{
+        border: 2px solid salmon;
+        display: flex;
+        height: 580px;
+        /*to make them at centre horizontally */
+        justify-content: flex-start;
+       /* to make them at vertically center */
+        align-items: flex-end;
+        /* align-items OR justify-content: flex start to make it at beginning ; flex end to make it at end  */
+    /* flex-direction: column; --> to align items from top to bottom */
+    /* if flex direction is column then justify content acts as align items , vice veersa */
+    flex-wrap: wrap;
+    /* in case of overleak more items that can be embedded in row/column send them  to next row/column */
+align-content: flex-end;
+/* Used when flex-wrap is used, it aligns multiple rows/columns to center,right,left */    
+gap: 30px;
+/* to define gap b/w 2 items */
+row-gap: 50px;
+/* gap b/w 2 rows */
+column-gap: 10px;
+/* gap b/w 2 columns */
+}
+    .item{
+        height:92px;
+        width:92px;
+        border:2px;
+        margin:4px;
+        background-color: blueviolet;
+    }
+    .item1{
+        flex-grow: 3;
+    }
+</style>
+
+
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="item">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+           
+           
+            <div class="item"></div>
+            <div class="item">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+           
+           
+            <div class="item"></div>
+            <div class="item">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+           
+           
+            <div class="item"></div>
+            <div class="item">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+           
+           
+            
+            </div>
+        </main>
+</body>
+</html>
