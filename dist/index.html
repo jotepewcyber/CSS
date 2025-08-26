@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="./style.css" rel="stylesheet">
+</head>
+<!-- grid place-content-center : to place content at center of screen-->
+ <!-- h screen: center of full  screen-->
+<body class="bg-amber-900 grid place-content-center h-screen">
+    <h1 class="text-white text-4xl m-6">CSS</h1>
+    <div class="">
+        <!-- p6: padding 6 px ; max-w-sm: width small; margin: auto ; rounded-2xl : to make image rounded from corners; shadow-g : to give shadow; flex items-center: align-items center;space-x-4: space b/w image and content-->
+        <div class="p-6 max-w-sm mx-auto bg-white rounded-2xl shadow-lg flex items-center space-x-4">
+            <div>
+                <!-- height and width of image 12px-->
+                <img class="h-12 w-12" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-o55a3Zr5CS2RPiL2cNDVxsLVznKjMQFKpQ&s" alt="">
+            </div>
+            <div>
+                <div class="text-2xl font-medium text-green-700">
+                    TailWind CSS
+                    <!-- text-base : size base -->
+                    <p class="text-slate-800 text-base ">by Arunoday Tiwari</p>
+                </div>
+            </div>
+        </div>
+    </div>
+<!-- text-center: to put text at center; mt-2:margin from top 2; hover:bg-amber-200: change bg to amber color on hover; hover:text-black: change text to black on hover-->
+    <button class="bg-sky-500 text-center mt-2 text-white text-base p-2 rounded-xl hover:bg-amber-200 hover:text-black ">Buy Now</button>
+<!-- my-4 : margin from y axis 4; md:text-green-600: on medium size screen make text green-600 ; sm:text-red-600: on small screen make color red-600 -->
+    <div class="text-center my-4">
+        <p class="text-white md:text-green-600 sm:text-red-600">Lorem, ipsum dolor.</p>
+    </div>
+
+    <div class="mt-3">
+        <!-- max-w-sm: width small; mx-auto: margin along x axis auto; overflow-hidden: to prevent overflow;  md:max-w-2xl: on medium or larger screen image size becomes 2XL;  md:flex: on medium screen apply flex-->
+        <div class="max-w-sm mx-auto bg-white rounded-2xl overflow-hidden md:max-w-2xl">
+            <div class="md:flex">
+            <div>
+                <!-- on medium screen do height full and width:48 -->
+                <img class="h-48 w-full object-cover m:h-full m:w-48" src="https://images.pexels.com/photos/33272071/pexels-photo-33272071.jpeg?_gl=1*1kl4cb4*_ga*MTE5MjU0NTg0NS4xNzU1MjY0NTY4*_ga_8JE65Q40S6*czE3NTUyNjQ1NjgkbzEkZzEkdDE3NTUyNjQ4NDQkajkkbDAkaDA." alt="">
+            </div>
+            <div class="p-8">
+                <!-- class=uppercase: to make all thing in uppercase letters ; tracking-widest: distance b/w letters -->
+                <div class="uppercase tracking-wide text-indigo-500 font-semibold">An awesome card</div>
+                <a class="block mt-1 text-lg font-medium text-black hover:text-blue-700" href="#">Tailwind CSS is amazing, once you understand the <span class="bg-yellow-500 p-[2px]">power</span> of it.</a>
+                <p class="mt-2 text-slate-700">Lorem ipsum, dolor sit amet  .</p>
+            </div>
+        </div>
+    </div>
+    </div>
+</body>
+</html>
